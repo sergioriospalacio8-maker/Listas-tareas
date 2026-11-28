@@ -73,3 +73,45 @@ h1 {
     font-weight: bold;
     color: #444;
 }
+
+.formulario {
+    margin-bottom: 25px;
+}
+
+.entrada-tarea {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+}
+
+.entrada-tarea input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    outline: none;
+}
+
+.entrada-tarea input:focus {
+    border-color: #2563eb;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 6px;
+    padding: 11px 16px;
+    font-size: 14px;
+    transition: background-color 0.2s ease;
+}
+
+#agregarBtn {
+    background-color: #2563eb;
+    color: white;
+}
+
+#agregarBtn:hover {
+    background-color: #1d4ed8;
+}
