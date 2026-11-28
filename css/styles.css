@@ -27,3 +27,49 @@ h1 {
     margin-bottom: 25px;
     color: #222;
 }
+
+.resumen {
+    margin-bottom: 25px;
+}
+
+.contadores {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.contadores p {
+    font-size: 14px;
+    font-weight: bold;
+    color: #444;
+}
+
+.contadores span {
+    color: #2563eb;
+}
+
+.barra-progreso {
+    width: 100%;
+    height: 14px;
+    background-color: #e5e7eb;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progreso {
+    width: 0%;
+    height: 100%;
+    background-color: #22c55e;
+    border-radius: 20px;
+    transition: width 0.3s ease;
+}
+
+.porcentaje {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #444;
+}
