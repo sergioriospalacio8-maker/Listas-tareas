@@ -51,6 +51,46 @@ function agregarTarea() {
     mensajeError.textContent = "";
 
     actualizarProgreso();
-
 }
+
+listaTareas.addEventListener("click", function(evento) {
+
+    const boton = evento.target.closest("button");
+
+    if (!boton || !listaTareas.contains(boton)) {
+        return;
+    }
+
+    const tarea = boton.closest(".tarea");
+
+    if (!tarea) {
+        return;
+    }
+
+    const accion = boton.dataset.action;
+
+    if (accion === "completar") {
+        tarea.classList.toggle("completada");
+
+        const estaCompletada = tarea.classList.contains("completada");
+
+        if (estaCompletada) {
+            boton.textContent = "Desmarcar";
+            boton.classList.remove("btn-completar");
+            boton.classList.add("btn-desmarcar");
+
+        } else {
+            boton.textContent = "Completar";
+            boton.classList.remove("btn-desmarcar");
+            boton.classList.add("btn-completar");
+        }
+    }
+
+    if (accion === "eliminar") {
+        tarea.remove();
+
+        actualizarProgreso();
+    }
+});
+
 
