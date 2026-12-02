@@ -93,4 +93,36 @@ listaTareas.addEventListener("click", function(evento) {
     }
 });
 
+function actualizarProgreso() {
 
+    const tareas = listaTareas.querySelectorAll(".tarea");
+    const total = tareas.length;
+    let completadas = 0;
+
+    tareas.forEach(function(tarea) {
+
+        if (tarea.classList.contains("completada")) {
+            completadas++;
+
+        }
+    });
+
+    const pendientes = total - completadas;
+    let porcentaje = 0;
+
+    if (total > 0) {
+        porcentaje = Math.round((completadas / total) * 100);
+    }
+
+    totalTexto.textContent = total;
+    completadasTexto.textContent = completadas;
+    pendientesTexto.textContent = pendientes;
+    barraProgreso.style.width = porcentaje + "%";
+    porcentajeTexto.textContent = porcentaje + " % completado";
+
+    if (total === 0) {
+        mensajeVacio.hidden = false;
+    } else {
+        mensajeVacio.hidden = true;
+    }
+}
