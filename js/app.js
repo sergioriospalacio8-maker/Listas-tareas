@@ -137,3 +137,5 @@ tarea.tareaInput.addEventListener("keydown", function(evento) {
         agregarTarea();
     }
 });
+
+actualizarProgreso();
