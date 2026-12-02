@@ -126,3 +126,8 @@ function actualizarProgreso() {
         mensajeVacio.hidden = true;
     }
 }
+
+agregarBtn.addEventListener("click", function(){
+    agregarTarea();
+
+});
