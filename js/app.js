@@ -131,3 +131,9 @@ agregarBtn.addEventListener("click", function(){
     agregarTarea();
 
 });
+
+tarea.tareaInput.addEventListener("keydown", function(evento) {
+    if (evento.key === "Enter") {
+        agregarTarea();
+    }
+});
